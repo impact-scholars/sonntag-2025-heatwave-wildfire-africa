@@ -1,0 +1,54 @@
+version: 1
+
+# Converted from Zenodo record 15126538 (https://zenodo.org/records/15126538).
+project:
+  id: isp-sonntag-2025-heatwave-wildfire-africa
+  title: "Temporal and Spatial Dynamics of Heatwave-Wildfire Relationships over Africa"
+  doi: 10.5281/zenodo.15126538
+  date: 2025-04-28
+  authors:
+  - name:
+      given: "Frank"
+      family: "Sonntag"
+    affiliations:
+    - "Independent Researcher, Freising, Germany"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Sadhvi"
+      family: "Kwatra"
+    affiliations:
+    - "Digital University Kerala, India"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Daniel"
+      family: "Hagan"
+    affiliations:
+    - "Hydro-Climate Extremes Lab, Ghent University, Ghent, Belgium"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Kenny T.C."
+      family: "Lim Kam Sian"
+    affiliations:
+    - "School of Atmospheric Science and Remote Sensing, Wuxi University, Wuxi, China"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Heat waves"
+  - "Wildfires"
+  - "Africa"
+  - "Tropics"
+  - "Climate Change"
+  github: https://github.com/impact-scholars/sonntag-2025-heatwave-wildfire-africa
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/9IID6iGUNtg?feature=shared
+  - file: "ISP2025-Heatwave-Wildfire-Africa-code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/9IID6iGUNtg?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
