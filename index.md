@@ -8,7 +8,7 @@ acknowledgements: |
 
 # Introduction
 
-The dynamics of heatwaves and wildfires in Africa have been shaped by both natural and anthropogenic factors over millennia [@adigun2024; @strydom2016; @justino2013]. Historically, fires were rare in the dense tropical forests of West and Central Africa due to the high moisture content and rapid decomposition rates, which limited fuel availability. However, the increasing frequency of wildfires in these regions can now be attributed to rising temperatures, prolonged droughts, and forest degradation [@wimberly2024].
+The dynamics of heatwaves and wildfires in Africa have been shaped by both natural and anthropogenic factors over millennia (Padin et al., 2024; {cite:alp}`strydom2016`; {cite:alp}`justino2013`). Historically, fires were rare in the dense tropical forests of West and Central Africa due to the high moisture content and rapid decomposition rates, which limited fuel availability. However, the increasing frequency of wildfires in these regions can now be attributed to rising temperatures, prolonged droughts, and forest degradation [@wimberly2024].
 
 In the past century, the incidence of heatwaves in Africa has received relatively little attention compared to other regions. For instance, only two heatwaves in sub-Saharan Africa have been recorded in the Emergency Events Database (EM-DAT) over the past 120 years, whereas Europe has documented 83 heatwaves in the last four decades [@oxford2020]. This discrepancy highlights a significant research gap regarding the historical prevalence and impacts of heatwaves across the African continent.
 
