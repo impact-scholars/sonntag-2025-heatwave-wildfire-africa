@@ -1,52 +1,59 @@
 version: 1
 
-# Converted from Zenodo record 15126538 (https://zenodo.org/records/15126538).
+# Converted from Zenodo record 15126538 (https://zenodo.org/records/15126538): manuscript PDF,
+# appendix PDF, figure, public summary comic, CRediT sheet and code.
 project:
   id: isp-sonntag-2025-heatwave-wildfire-africa
   title: "Temporal and Spatial Dynamics of Heatwave-Wildfire Relationships over Africa"
   doi: 10.5281/zenodo.15126538
   date: 2025-04-28
   authors:
-  - name:
-      given: "Frank"
-      family: "Sonntag"
+  - name: Frank Sonntag
     affiliations:
-    - "Independent Researcher, Freising, Germany"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Sadhvi"
-      family: "Kwatra"
+    - Independent Researcher, Freising, Germany
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Sadhvi Kwatra
     affiliations:
-    - "Digital University Kerala, India"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Daniel"
-      family: "Hagan"
+    - Digital University Kerala, India
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Daniel Hagan
     affiliations:
-    - "Hydro-Climate Extremes Lab, Ghent University, Ghent, Belgium"
-    # roles: from the CRediT sheet
+    - Hydro-Climate Extremes Lab, Ghent University, Ghent, Belgium
+    roles: [Investigation, Methodology, Project administration, Writing - review & editing]
   - name:
-      given: "Kenny T.C."
-      family: "Lim Kam Sian"
+      given: Kenny T.C.
+      family: Lim Kam Sian
+      literal: Kenny T.C. Lim Kam Sian
     affiliations:
-    - "School of Atmospheric Science and Remote Sensing, Wuxi University, Wuxi, China"
-    # roles: from the CRediT sheet
+    - School of Atmospheric Science and Remote Sensing, Wuxi University, Wuxi, China
+    roles: [Project administration, Writing - review & editing]
   keywords:
-  - "Heat waves"
-  - "Wildfires"
-  - "Africa"
-  - "Tropics"
-  - "Climate Change"
+  - Heat waves
+  - Wildfires
+  - Africa
+  - Tropics
+  - Climate Change
   github: https://github.com/impact-scholars/sonntag-2025-heatwave-wildfire-africa
   bibliography:
   - bib.bib
   toc:
   - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
   downloads:
   - title: Seminar Presentation
     url: https://youtu.be/9IID6iGUNtg?feature=shared
-  - file: "ISP2025-Heatwave-Wildfire-Africa-code.zip"
+  - file: ISP2025-Heatwave-Wildfire-Africa-code.zip
     title: Code
+  - file: ISP2025-Heatwave-Wildfire-Africa-summary-public.png
+    title: Summary for the general public (comic)
   options:
     youtube: https://youtu.be/9IID6iGUNtg?feature=shared
     oaktree-sapling:
