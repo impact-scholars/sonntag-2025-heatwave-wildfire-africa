@@ -57,8 +57,13 @@ In our study, we computed the information flow from heatwave frequency to fire c
 
 Overall we do not see a strong causal relationship between heat wave frequency and fire count.
 
+```{raw:typst}
+#counter(figure.where(kind: "figure")).update(1)
+```
+
 :::{figure} figures/figure-a2b-information-flow.png
 :label: fig-a2b-information-flow
+:enumerator: A2
 :alt: Map of Africa with the information flow from heatwave frequency to fire count at the 90% significance level, between -0.24 and 0.24; almost all grid cells in the two study areas are near zero.
 
 Information flow from heatwave frequency to fire count
@@ -70,6 +75,7 @@ While we see Spearman correlation coefficients above 0.4 for most grid cells in 
 
 :::{figure} figures/figure-a3-spearman.png
 :label: fig-a3-spearman
+:enumerator: A3
 :alt: Map of Africa with the Spearman correlation between monthly heatwave frequency and monthly fire count for months with SPEI below -1; most grid cells in both study areas are strongly positive, many above 0.8.
 
 Spearman correlation between monthly heatwave frequency and monthly number of fires for months with SPEI < -1
@@ -77,6 +83,7 @@ Spearman correlation between monthly heatwave frequency and monthly number of fi
 
 :::{figure} figures/figure-a4-spearman-significance.png
 :label: fig-a4-spearman-significance
+:enumerator: A4
 :alt: Map of Africa with the statistical significance of the Spearman correlation for the same months; nearly all grid cells in both study areas show low values, with a few scattered dark red cells.
 
 Statistical significance of Spearman correlation between monthly heatwave frequency and monthly number of fires.
