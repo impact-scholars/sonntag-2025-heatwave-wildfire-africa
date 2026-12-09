@@ -1,33 +1,60 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15126538 (https://zenodo.org/records/15126538): manuscript PDF,
+# appendix PDF, figure, public summary comic, CRediT sheet and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-sonntag-2025-heatwave-wildfire-africa
+  title: "Temporal and Spatial Dynamics of Heatwave-Wildfire Relationships over Africa"
+  doi: 10.5281/zenodo.15126538
+  date: 2025-04-28
+  authors:
+  - name: Frank Sonntag
+    affiliations:
+    - Independent Researcher, Freising, Germany
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Sadhvi Kwatra
+    affiliations:
+    - Digital University Kerala, India
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Daniel Hagan
+    affiliations:
+    - Hydro-Climate Extremes Lab, Ghent University, Ghent, Belgium
+    roles: [Investigation, Methodology, Project administration, Writing - review & editing]
+  - name:
+      given: Kenny T.C.
+      family: Lim Kam Sian
+      literal: Kenny T.C. Lim Kam Sian
+    affiliations:
+    - School of Atmospheric Science and Remote Sensing, Wuxi University, Wuxi, China
+    roles: [Project administration, Writing - review & editing]
+  keywords:
+  - Heat waves
+  - Wildfires
+  - Africa
+  - Tropics
+  - Climate Change
   github: https://github.com/impact-scholars/sonntag-2025-heatwave-wildfire-africa
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/9IID6iGUNtg?feature=shared
+  - file: ISP2025-Heatwave-Wildfire-Africa-code.zip
+    title: Code
+  - file: ISP2025-Heatwave-Wildfire-Africa-summary-public.png
+    title: Summary for the general public (comic)
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/9IID6iGUNtg?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
