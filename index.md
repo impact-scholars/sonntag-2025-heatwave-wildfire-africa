@@ -6,6 +6,10 @@ acknowledgements: |
   We would like to express our sincere gratitude to Dr. Daniel Hagan and Dr. T.C. Lim Kam Sian for their invaluable insights and supervision throughout this study. Their guidance and expertise have been instrumental in shaping the direction and outcomes of this research. We deeply appreciate their constructive feedback.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126538>.
+:::
+
 +++ {"part": "summary"}
 
 ![A comic in five panels, with maps of Africa and charts. "Africa's wildfires and heatwaves have been shaped by climate and human activities for centuries. But do heatwaves always lead to more fires?" A map marks a northern and a southern fire region; wildfire seasons are November to April in the north and May to October in the south. "In the north, fire activity has decreased, even though heatwave events have increased": a climate researcher says "Despite higher temperatures, there's no clear trend in droughts, and the fire counts are declining", and a colleague adds "Maybe, it's better fire management or land-use changes!" "In the south, fire counts have slightly increased, but the burned area is shrinking": "More ignitions, but smaller fires. Moisture balance is improving!" "But heat extremes are still rising." "The impact of heatwaves on wildfires is complex. Regional differences in climate, fire management, and moisture levels matter!" Northern region: stable moisture, decreased fire count and burned area, increased drying. Southern region: increased moisture, increased ignitions, decreased burned area. "Heatwaves are increasing, but fires don't always follow the same pattern."](ISP2025-Heatwave-Wildfire-Africa-summary-public.png)
